@@ -1,1 +1,2 @@
 # Capstone_2
+For this project, I'll be analyzing sales data from two EmporiUm sales territories: Florida in the South Region and New York in the East Region. My goal is to compare sales performance, identify trends, and explore insights that could help the marketing team better understand customer purchasing behavior. I'll be using Python, Jupyter Notebook, and data visualizations to walk through the analysis and share my findings
