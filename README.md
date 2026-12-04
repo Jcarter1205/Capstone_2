@@ -1,5 +1,5 @@
 # Capstone_2
-
+https://drive.google.com/file/d/14PnoqqA_YDAPUqaofviUQGHfavpPl_sE/view?usp=sharing
 ## EmporiUm Sales Analysis
 
 For this project, I worked with sales data from two EmporiUm territories: Florida (South Region) and New York (East Region). My goal was to compare sales between the two territories, look for patterns, see what customers were buying, and find ways the company could improve its marketing.
